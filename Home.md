@@ -1,14 +1,8 @@
-[[AboutGss]]
-[[GssUsage]] 
-<a href="http://cartagen.org/api/">API Docs</a>
-[[CartagenTwoProposal]]
-[[StylesheetGallery]]
-See a variety of stylesheets demonstrating Cartagen's abilities:
-
-<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/authors.gss"><img src="http://farm3.static.flickr.com/2594/3966967238_7a7bfffac3_m.jpg"></a>
-<a href="http://newsflow.cartagen.org"><img src="http://farm3.static.flickr.com/2461/3966975886_15091b990d_m.jpg"></a>
-<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/warcraft.gss"><img src="http://farm3.static.flickr.com/2510/3753496047_fe4565959b_m.jpg"></a>
-<a href="http://fwish.cartagen.org"><img src="http://farm3.static.flickr.com/2619/3824100955_2f2753c009_m.jpg"></a>
+* [[AboutGss]]
+* [[GssUsage]] 
+* <a href="http://cartagen.org/api/">API Docs</a>
+* [[CartagenTwoProposal]]
+* [[StylesheetGallery]]
 
 ## What Is It? ##
 
@@ -33,9 +27,7 @@ ___ maps which incorporate rich and dynamic data, and most of all maps which tel
 
 You can also look at the [video introduction](http://www.vimeo.com/5542907):
 
-See Also:
-
-<object width="701" height="438"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=5542907&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=f06&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=5542907&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=f06&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="701" height="438"></embed></object><p><a href="http://vimeo.com/5542907">Cartagen 0.5 Demo</a> from <a href="http://vimeo.com/user263756">Jeffrey Warren</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
+<a href="http://vimeo.com/5542907">Cartagen 0.5 Demo</a>
 
 ## Troubleshooting ##
 
@@ -47,10 +39,9 @@ For help using Cartagen, see: [[TroubleshootingCartagen]]
 
 Also read about [[CartagenSMS]], a tool for reporting geographic data in real time, <b>without a GPS</b>.
 
-[[CartagenAerial]]
-[[GrassrootsMappngLima]]
-[[CartagenSextant]]
-[[MapWarpingWithCartagen]]
+* [[CartagenAerial]]
+* [[CartagenSextant]]
+* [[MapWarpingWithCartagen]]
 
 ## How Can I Help? ##
 
@@ -63,4 +54,10 @@ The Cartagen project was created by Jeff Warren and Ben Weissman at the MIT Medi
 ## Misc. ##
 
 Cartagen uses a version of  the GLOP Javascript Canvas environment developed at the MIT Media Lab. For details see 
+
+See a variety of stylesheets demonstrating Cartagen's abilities:
+<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/authors.gss"><img src="http://farm3.static.flickr.com/2594/3966967238_7a7bfffac3_m.jpg"></a>
+<a href="http://newsflow.cartagen.org"><img src="http://farm3.static.flickr.com/2461/3966975886_15091b990d_m.jpg"></a>
+<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/warcraft.gss"><img src="http://farm3.static.flickr.com/2510/3753496047_fe4565959b_m.jpg"></a>
+<a href="http://fwish.cartagen.org"><img src="http://farm3.static.flickr.com/2619/3824100955_2f2753c009_m.jpg"></a>
 
