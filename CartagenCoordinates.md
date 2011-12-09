@@ -1,6 +1,6 @@
 <img src="http://farm5.static.flickr.com/4055/4399100349_600d1e21dc.jpg" />
 
-The Cartagen coordinate system describes x and y coordinates for both the entire map (effectively the whole world) and for the viewport - creating confusion for some developers. Here we outline all the notable coordinate systems you can use in \JavaScript:
+The Cartagen coordinate system describes x and y coordinates for both the entire map (effectively the whole world) and for the viewport - creating confusion for some developers. Here we outline all the notable coordinate systems you can use in JavaScript:
 
 ### Viewport coordinates ###
 

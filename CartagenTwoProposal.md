@@ -8,7 +8,7 @@ Here we are outlining key elements of a possible Cartagen 2.0 release.
 * separation of Cartagen javascript code from Ruby - server vs. client repos
 * formalizing interconnects between cartagen and a parent codebase for server/client agnosticism
 * test suite - base on a test map a la Acid2
-* separate Knitter and others into \PublicLaboratory.org mapper toolkit, with raster analysis features -- NDVI, etc
+* separate Knitter and others into <PublicLaboratory.org> mapper toolkit, with raster analysis features -- NDVI, etc
 * z-index in GSS spec, use as basis for multipass rendering (casings, dotted lines, consolidate stroke() calls for optimization)
 * x,y for mercator, use scale (pix_per_unit), with Projection.units = meters as default
 

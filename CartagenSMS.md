@@ -28,6 +28,6 @@ Advanced Cartagen SMS commands can relay messages to anyone else near your locat
 
 Cartagen SMS is based on work done in the NextLab initiative at the MIT Media Lab.
 
-\NextLab Disaster Management overview: [http://vimeo.com/2464809](http://vimeo.com/2464809)
-\InnovGreen/Vietnam tree growth reporting; field work: [http://vimeo.com/4184955](http://vimeo.com/4184955)
+NextLab Disaster Management overview: [http://vimeo.com/2464809](http://vimeo.com/2464809)
+InnovGreen/Vietnam tree growth reporting; field work: [http://vimeo.com/4184955](http://vimeo.com/4184955)
 

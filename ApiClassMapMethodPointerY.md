@@ -1,1 +1,1 @@
-See CartagenCoordinates for a discussion of coordinate systems.
+See [[CartagenCoordinates]] for a discussion of coordinate systems.

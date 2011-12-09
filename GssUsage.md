@@ -2,7 +2,7 @@
 
 GSS is valid JSON (<http://www.json.org/>), but follows the format of CSS as much as possible.
 
-To see a fairly long GSS file, visit <http://cartagen.org/static/rome/style.gss>, or visit the StylesheetGallery
+To see a fairly long GSS file, visit <http://cartagen.org/static/rome/style.gss>, or visit the [[StylesheetGallery]]
 
 Here's an example style from a GSS file:
 
@@ -70,9 +70,9 @@ In the above example [essays](http://www.essaywriter.co.uk/services.aspx), the \
 },
 </pre>
 
-In that example, the strokeStyle function is run once, then the result is used for 30 seconds. After 30 seconds, the function is run again, and the new value is used [bodybuilding workout shirts]http://www.bodybuildingworkoutshirts.com/).
+In that example, the strokeStyle function is run once, then the result is used for 30 seconds. After 30 seconds, the function is run again, and the new value is used.
 
-## Hover and \MouseDown styles ##
+## Hover and MouseDown styles ##
 
 For hover and mouseDown styles, the syntax is:
 
@@ -93,7 +93,7 @@ The above converts the user name of the contributor (from OSM) to a hex string u
 
 <http://cartagen.org/?gss=http://unterbahn.com/cartagen/style.gss>
 
-To trigger a \JavaScript call on **hover** or **mouseDown**, nest an **action** property in the event's style definition, like so:
+To trigger a JavaScript call on **hover** or **mouseDown**, nest an **action** property in the event's style definition, like so:
 
 <pre>building: {
 	lineWidth: 0.001,

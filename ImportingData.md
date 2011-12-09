@@ -1,4 +1,4 @@
-So, for example, Kate wanted to use a more recent dump of the Rio de Janiero map data from [OpenStreetMap.org](http://openstreetmap.org). She navigated to Rio on that site, and opened the Export menu. She checked "\OpenStreetMap XML Data"  under Format to Export, and pressed "Export". 
+So, for example, Kate wanted to use a more recent dump of the Rio de Janiero map data from [OpenStreetMap.org](http://openstreetmap.org). She navigated to Rio on that site, and opened the Export menu. She checked "OpenStreetMap XML Data"  under Format to Export, and pressed "Export". 
 
 A file called "map.osm.xml" was downloaded, with a lot of lines like this:
 
@@ -6,7 +6,7 @@ A file called "map.osm.xml" was downloaded, with a lot of lines like this:
 
 ### What to do next? ###
 
-Well, you need to get a running copy of Cartagen Server, which you can find at [Github](http://github.com/jywarren/cartage) (more info at CartagenServer). Or you can use the existing demo install of Cartagen at [cartagen.org](http://cartagen.org).
+Well, you need to get a running copy of Cartagen Server, which you can find at [Github](http://github.com/jywarren/cartage) (more info at [[CartagenServer]]). Or you can use the existing demo install of Cartagen at [cartagen.org](http://cartagen.org).
 
 I'll assume you're running a local copy at "http://localhost:3000/", a common port number for Rails applications. If you're not, just substitute "http://cartagen.org/" wherever you see it.
 
@@ -36,7 +36,7 @@ You can now use this file as a standard static layer in CartagenClient, with the
 
 For large datasets which are impractical to load statically, you might consider 'tricking' Cartagen into thinking it actually does have a dynamic server generating data tiles. 
 
-Cartagen dynamic data consists of files in the format yourserver.org/api/0.6/geohash/xxxxxx.json (to follow the [\OpenStreetMap Rails port modification](http://unterbahn.com/2009/07/serving-osm-json-alongside-xml-from-the-openstreetmap-rails-port/)). You can use wget or a browser to just download all the files relevant to your project, and store them at that relative path.  (to learn more about geohashes, see the [Geohash article on Wikipedia](http://en.wikipedia.org/wiki/Geohash))
+Cartagen dynamic data consists of files in the format yourserver.org/api/0.6/geohash/xxxxxx.json (to follow the [OpenStreetMap Rails port modification](http://unterbahn.com/2009/07/serving-osm-json-alongside-xml-from-the-openstreetmap-rails-port/)). You can use wget or a browser to just download all the files relevant to your project, and store them at that relative path.  (to learn more about geohashes, see the [Geohash article on Wikipedia](http://en.wikipedia.org/wiki/Geohash))
 
 Visiting Cartagen.org/find/rio gets you to Rio de Janiero, but [http://cartagen.org/find/rio?grid=black](http://cartagen.org/find/rio?grid=black) shows the geohash grid overlaid on the map.
 

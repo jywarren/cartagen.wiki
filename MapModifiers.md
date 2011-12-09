@@ -6,7 +6,7 @@ To change the initial zoom level, add the *zoom_level* parameter to your URL:
 
 Try zoom levels ranging from 0.1 to 3.
 
-**To view LIVE \OpenStreetMap data**
+**To view LIVE OpenStreetMap data**
 
 add "**?live=true**" to the end of your URL, like:
 

@@ -1,5 +1,4 @@
-Stylesheets demonstrating the use of GSS:
-
+##Stylesheets demonstrating the use of GSS:##
 
 ### Warcraft II stylesheet ###
 

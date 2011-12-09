@@ -17,7 +17,7 @@ When prompted, save the file. If you ware not prompted, it is probably placed au
 
 ![Saving Cartagen](/resources/client-setup/step2.png)
 
-Cartagen is packaged as a zip file. Extract the file. Depending on your system, you may need to double-click th file, or right-click and select "extract" or "unarchive".
+Cartagen is packaged as a zip file. Extract the file. Depending on your system, you may need to double-click the file, or right-click and select "extract" or "unarchive".
 
 ![Extracting Cartagen](/resources/client-setup/step3.png)
 
@@ -47,7 +47,7 @@ Place the downloaded file into the Cartagen folder.
 
 ![Moving data file](/resources/client-setup/step8.png)
 
-Open the index.html file in the Cartagen folder using a text editor, for example "\TextEdit", "Notepad", or "GEdit".
+Open the index.html file in the Cartagen folder using a text editor, for example "TextEdit", "Notepad", or "GEdit".
 
 ![Opening index.html](/resources/client-setup/step9.png)
 
@@ -65,7 +65,7 @@ Thats it! Just save the file and open it in your web browser:
 
 ### Your own map data ###
 
-Say you want to grab the latest \OpenStreetMap data, or your own OSM-XML formatted dataset. Learn how to convert your 'osm.xml' files into 'osm.json' format at ImportingData
+Say you want to grab the latest OpenStreetMap data, or your own OSM-XML formatted dataset. Learn how to convert your 'osm.xml' files into 'osm.json' format at ImportingData
 
 ### Bleeding Edge Version ###
 
@@ -73,4 +73,4 @@ If you want to test out the latest new features and get the ltest fixes, you can
 
 ### Customizing Cartagen ###
 
-To customize Cartagen, change the parameters in the Cartagen.setup command at the top of index.html. Read more at CustomizingCartagen.
+To customize Cartagen, change the parameters in the Cartagen.setup command at the top of index.html. Read more at [[CustomizingCartagen]].

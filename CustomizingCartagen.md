@@ -87,7 +87,7 @@ Hides the overlay (or any element called "brief"). Not used on sites that don't 
 
 ### load_user_features ###
 
-Causes Cartagen to load data from the CartagenAPI. This will only work on a CartagenServer installation. Defaults to false.
+Causes Cartagen to load data from the [[CartagenAPI]]. This will only work on a CartagenServer installation. Defaults to false.
 
 ### grid ###
 

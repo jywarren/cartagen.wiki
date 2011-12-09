@@ -8,6 +8,6 @@ This is a known bug in Safari 4: if you check your console, you will see:
 
 10/2/09 7:41:38 PM	[0x0-0x424424].com.apple.Safari[59690]	Assertion failed: ((min.y == p[0].y && max.y == p[order].y) || (min.y == p[order].y && max.y == p[0].y)), function crossing_count, file Paths/path-crossing.c, line 176.
 
-We hope the \WebKit team (or Apple?) will resolve it soon.
+We hope the WebKit team (or Apple?) will resolve it soon.
 
 Bug report: https://bugs.webkit.org/show_bug.cgi?id=30074

@@ -1,4 +1,4 @@
-Say you're running an instance of CartagenServer, or even just a copy of CartagenClient, but you want access to the full map data for the planet (provided by \OpenStreetMap). But you don't want to run a Planet server!
+Say you're running an instance of [[CartagenServer]], or even just a copy of [[CartagenClient]], but you want access to the full map data for the planet (provided by \OpenStreetMap). But you don't want to run a Planet server!
 
 First, you'll **static_map** to **false** in your html:
 
@@ -28,7 +28,7 @@ To accomplish that, uncomment the following lines from **/app/controllers/api_co
 
 ## .htaccess redirecting ##
 
-For higher performance, you can redirect requests to your CartagenServer instance's /api/0.6/ directory with a .htaccess file containing the following lines:
+For higher performance, you can redirect requests to your [[CartagenServer]] instance's /api/0.6/ directory with a .htaccess file containing the following lines:
 
 <pre>Redirect 301 /api/0.6/(.*) http://cartagen.org/api/0.6/$1</pre>
 

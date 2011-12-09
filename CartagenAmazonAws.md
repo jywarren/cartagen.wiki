@@ -10,9 +10,9 @@
 
 [http://uec-images.ubuntu.com/releases/karmic/release/](http://uec-images.ubuntu.com/releases/karmic/release/)
 
-###\MapBox by [DevelopmentSeed]()###
+###MapBox by [DevelopmentSeed](http://developmentseed.com)###
 
-_\MapBox offers Postgres data files on an EBS. They also have an EC2 image, but not of the Rails port, so it's not useful for serving Cartagen PlanetServer_
+_MapBox offers Postgres data files on an EBS. They also have an EC2 image, but not of the Rails port, so it's not useful for serving Cartagen [[PlanetServer]]_
 
 * [Latest Amazon EBS images](http://mapbox.com/data/osm-planet) (~weekly)
 * [Using \MapBox EBSs](http://mapbox.com/osm-planet/using-osm-planet-ebs)

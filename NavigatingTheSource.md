@@ -15,7 +15,7 @@ The Javascript source is documented with [JsDoc Toolkit](http://code.google.com/
 #### Conventions ####
 
 * Functions and variables are use under_score_naming, unless they are node/way properties used for styling, in which case they are camelCased to be CSS-like
-* Classes are \CamelCased with the first letter capitalized
+* Classes are CamelCased with the first letter capitalized
 * Avoid globals! Find namespaces to put things in.
 * In general, classes and namespaces should have their own file.
 * If you can't find a good place to put something becuase it is used by many parts of Cartagen, put it in util/util.js.
@@ -23,7 +23,7 @@ The Javascript source is documented with [JsDoc Toolkit](http://code.google.com/
 
 #### X, Y Coordinates ####
 
-Coordinates in Cartagen can get complicated; there's latitude, longitude, Map x, Map y, Screen x, Screen y... an more! Learn all about it on the CartagenCoordinates page.
+Coordinates in Cartagen can get complicated; there's latitude, longitude, Map x, Map y, Screen x, Screen y... an more! Learn all about it on the [[CartagenCoordinates]] page.
 
 ## Geohashes ##
 

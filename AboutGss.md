@@ -63,12 +63,9 @@ way: {
 
 </code>
 
- 
-
 The above converts the user name of the contributor (from OSM) to a hex string usable as a color.
 
- 
-
 For a complete reference, see [[GssUsage]]. 
+
 * The vast changes that is taking place in the GSS sector has made it difficult to keep updated with the same. Many of the developers are finding it difficult to cope with these changes which occur too fast. I'm trying hard to cope with these changes. [d1s]
 

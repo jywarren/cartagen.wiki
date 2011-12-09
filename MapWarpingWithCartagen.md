@@ -1,5 +1,4 @@
-This is now possible with the [Cartagen Knitter](http://wiki.grassrootsmapping.org/show/CartagenKnitter).
-
+This is now possible with [MapKnitter](http://mapknitter.org)
 
 Related work:
 
