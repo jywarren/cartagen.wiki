@@ -1,21 +1,18 @@
-<div class="column" style='float:right;width:240px;padding:10px;border-left:1px solid #ccc;margin:15px;margin-right:0;padding-right:0'>
-			<h3 style='margin-top:0'>AboutGss &raquo;</h3>
-			<h3 style='margin-top:0'>GssUsage &raquo;</h3>
-			<h3 style='margin-top:0'><a href="http://cartagen.org/api/">API Docs</a>  &raquo;</h3>
-			<h3 style='margin-top:0'>CartagenTwoProposal &raquo;</h3>
-<hr />
-			<h3 style='margin-top:0'>StylesheetGallery &raquo;</h3>
-			<p>See a variety of stylesheets demonstrating Cartagen's abilities:</p>
-			<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/authors.gss"><img src="http://farm3.static.flickr.com/2594/3966967238_7a7bfffac3_m.jpg"></a>
-			<a href="http://newsflow.cartagen.org"><img src="http://farm3.static.flickr.com/2461/3966975886_15091b990d_m.jpg"></a>
-			<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/warcraft.gss"><img src="http://farm3.static.flickr.com/2510/3753496047_fe4565959b_m.jpg"></a>
-			<a href="http://fwish.cartagen.org"><img src="http://farm3.static.flickr.com/2619/3824100955_2f2753c009_m.jpg"></a>
+[[AboutGss]]
+[[GssUsage]] 
+<a href="http://cartagen.org/api/">API Docs</a>
+[[CartagenTwoProposal]]
+[[StylesheetGallery]]
+See a variety of stylesheets demonstrating Cartagen's abilities:
 
-</div>
+<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/authors.gss"><img src="http://farm3.static.flickr.com/2594/3966967238_7a7bfffac3_m.jpg"></a>
+<a href="http://newsflow.cartagen.org"><img src="http://farm3.static.flickr.com/2461/3966975886_15091b990d_m.jpg"></a>
+<a href="http://cartagen.org/find/london?gss=http://unterbahn.com/cartagen/warcraft.gss"><img src="http://farm3.static.flickr.com/2510/3753496047_fe4565959b_m.jpg"></a>
+<a href="http://fwish.cartagen.org"><img src="http://farm3.static.flickr.com/2619/3824100955_2f2753c009_m.jpg"></a>
 
 ## What Is It? ##
 
-Cartagen (<http://cartagen.org>) is a vector-based, client-side framework for rendering maps in native HTML 5. Written in \JavaScript, it uses the new Canvas element to load mapping data from various sources, including  \OpenStreetMap. 
+Cartagen (<http://cartagen.org>) is a vector-based, client-side framework for rendering maps in native HTML 5. Written in JavaScript, it uses the new Canvas element to load mapping data from various sources, including OpenStreetMap. 
 
 #### In short, Cartagen lets you make beautiful, customized maps with a simple stylesheet. ####
 
@@ -25,7 +22,7 @@ Mobile devices and networks have made possible distributed reporting of geograph
 
 #### Cartagen can display maps that change based on live data streams. ####
 
-It also offers the possibility of rendering \OpenStreetMap data which is not currently efficient with tile-based systems - such as authorship and time data. A simple but useful example is that Cartagen can show live \OpenStreetMap data -- in the sense that viewers see edits occurring in real time, with no rendering load on the server. 
+It also offers the possibility of rendering OpenStreetMap data which is not currently efficient with tile-based systems - such as authorship and time data. A simple but useful example is that Cartagen can show live OpenStreetMap data -- in the sense that viewers see edits occurring in real time, with no rendering load on the server. 
 
 With powerful mapping tools such as these, there is an opportunity for users to create their own maps -- not just pushpins and overlays, but completely 
 ___ maps which incorporate rich and dynamic data, and most of all maps which tell stories. Instead of a single canonical map for everyone, individuals and communities can make locally and personally relevant maps. 
@@ -38,35 +35,30 @@ You can also look at the [video introduction](http://www.vimeo.com/5542907):
 
 See Also:
 
-
-
 <object width="701" height="438"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=5542907&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=f06&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=5542907&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=f06&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="701" height="438"></embed></object><p><a href="http://vimeo.com/5542907">Cartagen 0.5 Demo</a> from <a href="http://vimeo.com/user263756">Jeffrey Warren</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
 
 ## Troubleshooting ##
 
-For help using Cartagen, see: TroubleshootingCartagen
+For help using Cartagen, see: [[TroubleshootingCartagen]]
 
-
-<div class="column" style='float:right;width:240px;padding:10px;border-left:1px solid #ccc;margin: 15px;margin-right:0;padding-right:0'>
 <img src='http://farm3.static.flickr.com/2666/3920239192_057e1fc7e6_m.jpg'/>
 
-<h3>Cartagen SMS</h3>
+###Cartagen SMS###
 
-<p>Also read about CartagenSMS, a tool for reporting geographic data in real time, <b>without a GPS</b>.</p>
+Also read about [[CartagenSMS]], a tool for reporting geographic data in real time, <b>without a GPS</b>.
 
-<h3>CartagenAerial</h3>
-<h3>GrassrootsMappingLima</h3>
-<h3>CartagenSextant</h3>
-<h3>MapWarpingWithCartagen</h3>
-</div>
+[[CartagenAerial]]
+[[GrassrootsMappngLima]]
+[[CartagenSextant]]
+[[MapWarpingWithCartagen]]
 
 ## How Can I Help? ##
 
-Head to the DeveloperCenter for ways to work with Cartagen, change it to fit your needs, and contribute to the project.
+Head to the [[DeveloperCenter]] for ways to work with Cartagen, change it to fit your needs, and contribute to the project.
 
 ## Who Are You? ##
 
-The Cartagen project is led by researchers at the MIT Media Lab in Cambridge, Massachusetts, USA, but we welcome contributions from anyone. Read about the CartagenContributors, or ContactUs.
+The Cartagen project was created by Jeff Warren and Ben Weissman at the MIT Media Lab's Center for Civic Media in Cambridge, Massachusetts, USA, but we welcome contributions from anyone. Read about the [[CartagenContributors]], or [[ContactUs]].
 
 ## Misc. ##
 
