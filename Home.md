@@ -35,7 +35,7 @@ For help using Cartagen, see: [[TroubleshootingCartagen]]
 
 <img src='http://farm3.static.flickr.com/2666/3920239192_057e1fc7e6_m.jpg'/>
 
-###Cartagen SMS###
+### Cartagen SMS ###
 
 Also read about [[CartagenSMS]], a tool for reporting geographic data in real time, <b>without a GPS</b>.
 
